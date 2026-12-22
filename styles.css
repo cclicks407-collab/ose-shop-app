@@ -500,3 +500,10 @@ h1, h2, h3 {
 .brand-copy {
   color: #ffffff;
 }
+.brand-logo {
+  display: block;
+  width: 180px;
+  height: 55px;
+  object-fit: contain;
+  object-position: left center;
+}
