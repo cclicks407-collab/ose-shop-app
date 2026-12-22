@@ -2,7 +2,7 @@
 const WHATSAPP_NUMBER = "919023886072";
 
 const products = [
-  {id:1,name:"DEVAJI HDMI Cable",category:"HDMI & Cables",image:"",description:"4K HD | 1.5m, 3m, 5m, 10m and other lengths available"},
+  {id:1,name:"D-341B HDMI 5 MTR",category:"HDMI & Cables",image:"",description:"4K HD"},
   {id:2,name:"MAXICOM CAT6 Cable",category:"HDMI & Cables",image:"",description:"Lengths available from 1.5m to 50m"},
   {id:3,name:"USB Male/Female Wire",category:"HDMI & Cables",image:"",description:"MAXICOM | 1.5 Meter"},
   {id:4,name:"3RCA AV Cable",category:"HDMI & Cables",image:"",description:"Imported | 1.5 Meter"},
@@ -20,6 +20,47 @@ const products = [
   {id:16,name:"SAMCON 60W Soldering Iron",category:"Tools & Equipment",image:"",description:"60 Watt"},
   {id:17,name:"4+4 Power Strip",category:"Power & Accessories",image:"",description:"Pure Copper | 5 Yard Wire | Earthing"},
   {id:18,name:"HDMI to VGA Converter",category:"Converters",image:"",description:"Other Converters Also Available"}
+  {
+  id: 19,
+  name: "DEVAJI HDMI Cable 10M",
+  category: "HDMI AND CABLE ",
+  image: "images/hdmi-10m.jpg"
+},
+  {
+  id: 20,
+  name: "6+6 Power Strip",
+  category: "Power & Accessories",
+},
+    {
+  id: 21,
+  name: "HARWARD MEGA FLEXBOARD",
+  category: "Power & Accessories",
+},
+    {
+  id: 22,
+  name: "HARWARD HD FLEXBOARD",
+  category: "Power & Accessories",
+},
+    {
+  id: 23,
+  name: "JME 16 AMP POWERT STRIP",
+  category: "Power & Accessories",
+},
+    {
+  id: 24,
+  name: "D-341 HDMI 1.5 MTR ",
+  category: "HDMI AND CABLE",
+},
+    {
+  id: 25,
+  name: "D-341A HDMI 3 MTR ",
+  category: " HDMI AND CABLE",
+},
+    {
+  id: 26,
+  name: " ",
+  category: " ",
+},
 ];
 
 const icons = {
