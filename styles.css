@@ -410,3 +410,44 @@ footer small { display: block; color: #888; margin-top: 25px; font-size: 10px; }
   .contact-band { display: block; padding: 35px 20px; }
   .contact-button { display: inline-block; margin-top: 15px; }
 }
+
+/* OSE ROYAL GOLD PREMIUM THEME */
+
+body {
+  background: #f8f5ef;
+  color: #171717;
+}
+
+.topbar {
+  background: linear-gradient(135deg, #101010, #292015, #101010) !important;
+  border-bottom: 2px solid #c9a45c;
+}
+
+.hero {
+  background: linear-gradient(135deg, #101010, #30230f, #111111);
+  color: #ffffff;
+  border: 1px solid #c9a45c;
+  border-radius: 18px;
+  padding: 35px 22px;
+}
+
+button, .contact-button {
+  background: linear-gradient(135deg, #b88a36, #f2d58a, #b88a36);
+  color: #17120a;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+.product-card {
+  background: #ffffff;
+  border: 1px solid #e3d3ae;
+  border-radius: 15px;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+  overflow: hidden;
+}
+
+h1, h2, h3 {
+  letter-spacing: 0.4px;
+}
+
