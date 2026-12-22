@@ -1,0 +1,17 @@
+{
+  "name": "OM SADHANA ELECTRONICS",
+  "short_name": "OSE",
+  "description": "OSE પ્રોડક્ટ કેટલોગ અને WhatsApp પૂછપરછ",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#101828",
+  "icons": [
+    {
+      "src": "ose-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
