@@ -478,3 +478,25 @@ h1, h2, h3 {
   font-size: 17px;
   font-weight: 700;
 }
+
+/* OSE ORIGINAL LOGO - PREMIUM HEADER */
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand img {
+  width: 90px;
+  height: 65px;
+  object-fit: contain;
+  display: block;
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 4px;
+}
+
+.brand-copy {
+  color: #ffffff;
+}
