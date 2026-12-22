@@ -1,7 +1,7 @@
 {
   "name": "OM SADHANA ELECTRONICS",
   "short_name": "OSE",
-  "description": "OSE પ્રોડક્ટ કેટલોગ અને WhatsApp પૂછપરછ",
+  "description": "Browse OSE products and ask prices on WhatsApp."",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#ffffff",
