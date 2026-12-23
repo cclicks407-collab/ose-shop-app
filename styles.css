@@ -507,3 +507,99 @@ h1, h2, h3 {
   object-fit: contain;
   object-position: left center;
 }
+
+/* =================================
+   OSE ROYAL GOLD CATEGORY DESIGN
+================================= */
+
+.category-list {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  gap: 10px !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  white-space: nowrap;
+  padding: 12px 2px 16px;
+  margin: 22px 0 20px;
+  scrollbar-width: thin;
+  scrollbar-color: #c9a45c #f1eee8;
+  -webkit-overflow-scrolling: touch;
+}
+
+.category-list::-webkit-scrollbar {
+  height: 5px;
+}
+
+.category-list::-webkit-scrollbar-thumb {
+  background: #c9a45c;
+  border-radius: 20px;
+}
+
+.category-btn {
+  flex: 0 0 auto !important;
+  white-space: nowrap;
+  padding: 12px 19px !important;
+  border: 1px solid #d8c49b !important;
+  border-radius: 30px !important;
+  background: #ffffff !important;
+  color: #292319 !important;
+  font-size: 12px !important;
+  font-weight: 700;
+  letter-spacing: .2px;
+  box-shadow: 0 3px 10px rgba(0,0,0,.05);
+  transition: all .2s ease;
+}
+
+.category-btn.active {
+  background: linear-gradient(
+    135deg,
+    #17130d,
+    #44351c
+  ) !important;
+  color: #f3d58c !important;
+  border: 1px solid #c9a45c !important;
+  box-shadow: 0 4px 14px rgba(174,132,54,.22);
+}
+
+.category-btn:active {
+  transform: scale(.96);
+}
+
+/* PREMIUM PRODUCT CARDS */
+
+.product-card {
+  border: 1px solid #e4d4b2;
+  border-radius: 15px;
+  box-shadow: 0 5px 18px rgba(0,0,0,.06);
+}
+
+.product-card:hover {
+  border-color: #c9a45c;
+  box-shadow: 0 10px 25px rgba(0,0,0,.10);
+}
+
+.ask-btn {
+  background: linear-gradient(
+    120deg,
+    #e7cc8c,
+    #bd9145
+  ) !important;
+  color: #171717 !important;
+  border: 1px solid #b99450 !important;
+  border-radius: 8px !important;
+}
+
+/* MOBILE CATEGORY SPACING */
+
+@media (max-width: 600px) {
+  .category-list {
+    gap: 8px !important;
+    margin: 18px 0;
+    padding-bottom: 14px;
+  }
+
+  .category-btn {
+    padding: 11px 15px !important;
+    font-size: 11px !important;
+  }
+}
