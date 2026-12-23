@@ -281,9 +281,21 @@ const productData = [
 [272,"MULTITEC GTK-500 Tool Kit","Tools & Equipment",""]
 ];
 
-const products = productData.map(([id, name, category, description, image = ""]) => ({
-  id, name, category, description, image
-}));
+
+const CATEGORY_IMAGES = {
+  "Adapters": "https://nexon.ua/content/images/30/1000x1000l95mc0/blok-zhyvlennia-dlia-tv-prystavky-12v-1a-5.5-mm-46482967697256.jpg"
+};
+
+const products = productData.map(
+  ([id, name, category, description, image = ""]) => ({
+    id,
+    name,
+    category,
+    description,
+    image: image || CATEGORY_IMAGES[category] || ""
+  })
+);
+
 
 const icons = {
   "HDMI Cables": "⌁",
