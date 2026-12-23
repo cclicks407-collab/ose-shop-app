@@ -282,17 +282,82 @@ const productData = [
 ];
 
 const CATEGORY_IMAGES = {
-  "Adapters": "https://static.wixstatic.com/media/d70bf7_0e3e0d4645e14a4689d16e13f0208163~mv2.jpg/v1/fill/w_1000%2Ch_1000%2Cal_c%2Cq_85%2Cenc_avif%2Cquality_auto/d70bf7_0e3e0d4645e14a4689d16e13f0208163~mv2.jpg"
+  "Adapters":
+    "https://static.wixstatic.com/media/d70bf7_0e3e0d4645e14a4689d16e13f0208163~mv2.jpg/v1/fill/w_1000%2Ch_1000%2Cal_c%2Cq_85%2Cenc_avif%2Cquality_auto/d70bf7_0e3e0d4645e14a4689d16e13f0208163~mv2.jpg",
+
+  "HDMI Cables":
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Cable_TV_Box_Connectors_-_RCA_USB_HDMI_Cable_Input_Plugs.jpg",
+
+  "CAT6 Cables":
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Connectors_LAN_RCA_HDMI_SCART.jpg",
+
+  "3RCA Wires":
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Component_video_RCA.jpg",
+
+  "EP2 RCA Wires":
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Audio_Cable.JPG",
+
+  "VGA Cables":
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Vga-cable.jpg",
+
+  "EP2 EP Wires":
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Audio_Cable.JPG",
+
+  "USB Male/Female Wires":
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Cable_USB.jpg",
+
+  "Mic Wires":
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Audio_Cable.JPG",
+
+  "Dish Cables":
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Cable_TV_Box_Connectors_-_RCA_USB_HDMI_Cable_Input_Plugs.jpg",
+
+  "RJ45 Cables":
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Connectors_LAN_RCA_HDMI_SCART.jpg",
+
+  "Speakers & Audio":
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Professional_PA_System_Tools.jpg",
+
+  "Batteries":
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Lithium_batteries_9v_AA_AAA.jpeg",
+
+  "Tools & Equipment":
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Tools_66.jpg",
+
+  "Converters":
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Cable_TV_Box_Connectors_-_RCA_USB_HDMI_Cable_Input_Plugs.jpg",
+
+  "Power & Accessories":
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Extensioncord.jpg",
+
+  "Strips & Flex Boards":
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Power_strip.JPG",
 };
 
+const FLEXBOARD_IMAGE = "https://5.imimg.com/data5/RB/JG/JY/SELLER-74634649/flex-extension-board-500x500.jpg";
+
 const products = productData.map(
-  ([id, name, category, description, image = ""]) => ({
-    id,
-    name,
-    category,
-    description,
-    image: image || CATEGORY_IMAGES[category] || ""
-  })
+  ([id, name, category, description, image = ""]) => {
+    const productName = name.toUpperCase();
+
+    let categoryImage = CATEGORY_IMAGES[category] || "";
+
+    if (
+      category === "Strips & Flex Boards" &&
+      (productName.includes("FLEXBOARD") ||
+       productName.includes("FLEX BOX"))
+    ) {
+      categoryImage = FLEXBOARD_IMAGE;
+    }
+
+    return {
+      id,
+      name,
+      category,
+      description,
+      image: image || categoryImage
+    };
+  }
 );
 
 const icons = {
