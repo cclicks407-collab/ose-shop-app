@@ -316,10 +316,10 @@ const CATEGORY_IMAGES = {
     "https://commons.wikimedia.org/wiki/Special:FilePath/Connectors_LAN_RCA_HDMI_SCART.jpg",
 
   "Speakers & Audio":
-    "https://commons.wikimedia.org/wiki/Special:FilePath/Professional_PA_System_Tools.jpg",
+    "https://images.brilliantmade.com/uploads/variant_photo/photo/855605/7197-40-1.jpg",
 
   "Batteries":
-    "https://commons.wikimedia.org/wiki/Special:FilePath/Lithium_batteries_9v_AA_AAA.jpeg",
+    "https://www.quicktest.co.uk/cdn/shop/files/Batts1500x1500.jpg?v=1689837282",
 
   "Tools & Equipment":
     "https://commons.wikimedia.org/wiki/Special:FilePath/Tools_66.jpg",
@@ -331,7 +331,7 @@ const CATEGORY_IMAGES = {
     "https://commons.wikimedia.org/wiki/Special:FilePath/Extensioncord.jpg",
 
   "Strips & Flex Boards":
-    "https://commons.wikimedia.org/wiki/Special:FilePath/Power_strip.JPG",
+    "https://image.made-in-china.com/2f0j00PsSWUwnKwjrh/6-Outlets-Power-Strip-European-Schuko-Travel-Extension-Socket.webp",
 };
 
 const FLEXBOARD_IMAGE = "https://5.imimg.com/data5/RB/JG/JY/SELLER-74634649/flex-extension-board-500x500.jpg";
