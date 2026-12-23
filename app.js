@@ -281,9 +281,9 @@ const productData = [
 [272,"MULTITEC GTK-500 Tool Kit","Tools & Equipment",""]
 ];
 
-
 const CATEGORY_IMAGES = {
   "Adapters": "https://static.wixstatic.com/media/d70bf7_0e3e0d4645e14a4689d16e13f0208163~mv2.jpg/v1/fill/w_1000%2Ch_1000%2Cal_c%2Cq_85%2Cenc_avif%2Cquality_auto/d70bf7_0e3e0d4645e14a4689d16e13f0208163~mv2.jpg"
+};
 
 const products = productData.map(
   ([id, name, category, description, image = ""]) => ({
@@ -294,7 +294,6 @@ const products = productData.map(
     image: image || CATEGORY_IMAGES[category] || ""
   })
 );
-
 
 const icons = {
   "HDMI Cables": "⌁",
