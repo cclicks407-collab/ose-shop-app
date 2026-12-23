@@ -283,8 +283,7 @@ const productData = [
 
 
 const CATEGORY_IMAGES = {
-  "Adapters": "https://nexon.ua/content/images/30/1000x1000l95mc0/blok-zhyvlennia-dlia-tv-prystavky-12v-1a-5.5-mm-46482967697256.jpg"
-};
+  "Adapters": "https://static.wixstatic.com/media/d70bf7_0e3e0d4645e14a4689d16e13f0208163~mv2.jpg/v1/fill/w_1000%2Ch_1000%2Cal_c%2Cq_85%2Cenc_avif%2Cquality_auto/d70bf7_0e3e0d4645e14a4689d16e13f0208163~mv2.jpg"
 
 const products = productData.map(
   ([id, name, category, description, image = ""]) => ({
