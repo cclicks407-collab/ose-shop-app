@@ -1,17 +1,20 @@
+
 {
   "name": "OM SADHANA ELECTRONICS",
   "short_name": "OSE",
-  "description": "Browse OSE products and ask prices on WhatsApp."",
+  "description": "Official OSE Electronics Product Catalogue",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#ffffff",
+  "orientation": "portrait",
+  "background_color": "#101828",
   "theme_color": "#101828",
   "icons": [
     {
       "src": "ose-icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
