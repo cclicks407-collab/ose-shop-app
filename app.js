@@ -19,7 +19,7 @@ const products = [
   {id:15,name:"Imported Wire Cutter & Stripper",category:"Tools & Equipment",image:"",description:"Heavy Duty"},
   {id:16,name:"SAMCON 60W Soldering Iron",category:"Tools & Equipment",image:"",description:"60 Watt"},
   {id:17,name:"4+4 Power Strip",category:"Power & Accessories",image:"",description:"Pure Copper | 5 Yard Wire | Earthing"},
-  {id:18,name:"HDMI to VGA Converter",category:"Converters",image:"",description:"Other Converters Also Available"}
+  {id:18,name:"HDMI to VGA Converter",category:"Converters",image:"",description:"Other Converters Also Available"} ,
   {
   id: 19,
   name: "DEVAJI HDMI Cable 10M",
