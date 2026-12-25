@@ -438,14 +438,18 @@ function renderProducts() {
 
   grid.innerHTML = filtered.map(product => `
     <article class="product-card">
-      <div class="product-visual">
-        ${product.image
-          ? `<img src="${product.image}" alt="${product.name}" loading="lazy">`
-          : `<div class="product-placeholder">${icons[product.category] || "◇"}</div>
-             <span class="photo-note">Product photo coming soon</span>`
-        }
-      </div>
-      <div class="product-info">
+     <div class="product-visual">
+  <button class="wishlist-btn" data-id="${product.id}" onclick="toggleWishlist(${product.id})">
+    ${wishlist.includes(Number(product.id)) ? "❤️" : "🤍"}
+  </button>
+
+  ${product.image
+    ? `<img src="${product.image}" alt="${product.name}" loading="lazy">`
+    : `<div class="product-placeholder">${icons[product.category] || "◇"}</div>
+       <span class="photo-note">Product photo coming soon</span>`
+  }
+</div>
+<div class="product-info">
         <span class="product-category">${product.category}</span>
         <h3>${product.name}</h3>
         <p>${product.description || ""}</p>
