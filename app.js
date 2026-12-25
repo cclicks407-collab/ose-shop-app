@@ -420,6 +420,21 @@ function renderCategories() {
   });
 }
 
+let wishlist = JSON.parse(localStorage.getItem("oseWishlist")) || [];
+
+function toggleWishlist(id) {
+  id = Number(id);
+
+  if (wishlist.includes(id)) {
+    wishlist = wishlist.filter(item => item !== id);
+  } else {
+    wishlist.push(id);
+  }
+
+  localStorage.setItem("oseWishlist", JSON.stringify(wishlist));
+  renderProducts();
+}
+
 function renderProducts() {
   const term = searchInput.value.trim().toLowerCase();
 
@@ -437,7 +452,9 @@ function renderProducts() {
   }
 
   grid.innerHTML = filtered.map(product => `
-    <article class="product-card">
+    <article class="<button class="wishlist-btn" data-id="${product.id}" onclick="toggleWishlist(${product.id})">
+  ${wishlist.includes(product.id) ? "❤️" : "🤍"}
+</button>">
       <div class="product-visual">
         ${product.image
           ? `<img src="${product.image}" alt="${product.name}" loading="lazy">`
