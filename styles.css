@@ -719,3 +719,29 @@ h1, h2, h3 {
   .ose-footer-grid {grid-template-columns:repeat(2,1fr);gap:20px}
   .ose-about h2,.ose-reviews h2,.ose-faq h2,.ose-location h2 {font-size:24px}
 }
+
+/* OSE PREMIUM WISHLIST */
+.wishlist-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #d4af37;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #d4af37;
+  font-size: 21px;
+  cursor: pointer;
+  z-index: 5;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+.wishlist-btn:hover {
+  transform: scale(1.1);
+  background: #fff8df;
+}
+
+.product-card {
+  position: relative;
+}
