@@ -445,6 +445,9 @@ function renderProducts() {
              <span class="photo-note">Product photo coming soon</span>`
         }
       </div>
+      <button class="wishlist-btn" data-id="${product.id}" onclick="toggleWishlist(${product.id})">
+  ${wishlist.includes(product.id) ? "❤️" : "🤍"}
+</button>
       <div class="product-info">
         <span class="product-category">${product.category}</span>
         <h3>${product.name}</h3>
